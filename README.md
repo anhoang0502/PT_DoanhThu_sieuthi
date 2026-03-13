@@ -23,6 +23,7 @@ Click here to view the Dashboard built based on the EDA process [https://app.pow
 - In Naypyitaw, female members generate significantly higher revenue than males, accounting for 39.31%, far above Mandalay (30.46%) and Yangon (30.23%). This highlights the strong effectiveness of the loyalty program there.
 - Although overall member revenue slightly declined in February, female members actually increased spending, showing strong loyalty despite market downturns. Their purchases focus on Food & Beverages, Sports & Travel, and Home & Lifestyle, which also deliver the highest net profits (933.23, 820.68, 793.25).
 - High-value orders generally receive positive ratings (6.5–7.5). Unlike the general preference for e-wallets, female members favor Credit Cards (31,003.46), followed by Cash, then E-wallets.
+
 ** Recommendation
 - Offer exclusive promotions for members.
 - Investigate February’s order decline and adjust operations.
