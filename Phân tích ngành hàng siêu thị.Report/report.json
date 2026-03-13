@@ -1,0 +1,171 @@
+{
+  "config": "{\"version\":\"5.65\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.65\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "publicCustomVisuals": [
+    "BoxWhiskerChart1455240051538"
+  ],
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Page 2",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "e4674a322c483655189b",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"06342b6ecd7c60093734\",\"layouts\":[{\"id\":0,\"position\":{\"x\":900,\"y\":0,\"z\":4000,\"width\":380,\"height\":228.88888888888889,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"supermarket_data.Revenue\"}],\"Category\":[{\"queryRef\":\"supermarket_data.City\",\"active\":true}],\"Series\":[{\"queryRef\":\"supermarket_data.Customer type\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"},\"Name\":\"supermarket_data.Revenue\",\"NativeReferenceName\":\"Revenue\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"City\"},\"Name\":\"supermarket_data.City\",\"NativeReferenceName\":\"City\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"},\"Name\":\"supermarket_data.Customer type\",\"NativeReferenceName\":\"Customer type\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fillTransparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Doanh thu theo thành phố và nhóm khách hàng'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 228.89,
+          "width": 380.00,
+          "x": 900.00,
+          "y": 0.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"2176eb7aa20ce47db3ec\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":324.39862542955325,\"z\":12000,\"width\":340.893470790378,\"height\":229.82817869415805,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"treemap\",\"projections\":{\"Group\":[{\"queryRef\":\"supermarket_data.Product line\",\"active\":true}],\"Values\":[{\"queryRef\":\"Sum(supermarket_data.grossprofit)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Product line\"},\"Name\":\"supermarket_data.Product line\",\"NativeReferenceName\":\"Product line\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"grossprofit\"}},\"Function\":0},\"Name\":\"Sum(supermarket_data.grossprofit)\",\"NativeReferenceName\":\"Sum of grossprofit\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"grossprofit\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Lợi nhuận ròng theo từng ngành hàng'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Arial'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 229.83,
+          "width": 340.89,
+          "x": 0.00,
+          "y": 324.40,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"2e4f5bee9ae39eee1207\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1009.4845360824742,\"y\":101.16838487972508,\"z\":9000,\"width\":72.57731958762886,\"height\":31.890034364261165,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"supermarket_data.Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"},\"Name\":\"supermarket_data.Revenue\",\"NativeReferenceName\":\"Revenue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 31.89,
+          "width": 72.58,
+          "x": 1009.48,
+          "y": 101.17,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"4942f2ba94034e61d700\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":3000,\"width\":108.8659793814433,\"height\":96.76975945017182,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"supermarket_data.Gender\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Gender\"},\"Name\":\"supermarket_data.Gender\",\"NativeReferenceName\":\"Gender\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 96.77,
+          "width": 108.87,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"4f3f380145354c964927\",\"layouts\":[{\"id\":0,\"position\":{\"x\":108.8659793814433,\"y\":0,\"z\":2000,\"width\":167.14776632302406,\"height\":87.97250859106529,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"supermarket_data.Customer type\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"},\"Name\":\"supermarket_data.Customer type\",\"NativeReferenceName\":\"Customer type\"}]},\"expansionStates\":[{\"roles\":[\"Values\"],\"levels\":[{\"queryRefs\":[\"supermarket_data.Customer type\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null}}],\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}},\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Member'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 87.97,
+          "width": 167.15,
+          "x": 108.87,
+          "y": 0.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"62f480bfa7b8e6a6b715\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":146.25429553264604,\"z\":11000,\"width\":192.43986254295532,\"height\":178.1443298969072,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"supermarket_data.Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"},\"Name\":\"supermarket_data.Revenue\",\"NativeReferenceName\":\"Revenue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"36D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 178.14,
+          "width": 192.44,
+          "x": 0.00,
+          "y": 146.25,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"65d3c8b024750340047e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":493.3333333333333,\"z\":7000,\"width\":420,\"height\":226.66666666666666,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"supermarket_data.Product line\",\"active\":true}],\"Series\":[{\"queryRef\":\"supermarket_data.Gender\"}],\"Y\":[{\"queryRef\":\"Sum(supermarket_data.Quantity)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Product line\"},\"Name\":\"supermarket_data.Product line\",\"NativeReferenceName\":\"Product line\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Gender\"},\"Name\":\"supermarket_data.Gender\",\"NativeReferenceName\":\"Gender\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Quantity\"}},\"Function\":0},\"Name\":\"Sum(supermarket_data.Quantity)\",\"NativeReferenceName\":\"Sum of Quantity\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Quantity\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Doanh số của từng ngành hàng'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Arial'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 226.67,
+          "width": 420.00,
+          "x": 860.00,
+          "y": 493.33,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"67bf2f32e75c4d33ee14\",\"layouts\":[{\"id\":0,\"position\":{\"x\":900,\"y\":228.88888888888889,\"z\":8000,\"width\":381.1111111111111,\"height\":236.66666666666666,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Category\":[{\"queryRef\":\"supermarket_data.Customer type\",\"active\":true}],\"Series\":[{\"queryRef\":\"supermarket_data.Gender\"}],\"Y\":[{\"queryRef\":\"supermarket_data.Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"},\"Name\":\"supermarket_data.Customer type\",\"NativeReferenceName\":\"Customer type\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Gender\"},\"Name\":\"supermarket_data.Gender\",\"NativeReferenceName\":\"Gender\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"},\"Name\":\"supermarket_data.Revenue\",\"NativeReferenceName\":\"Revenue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fillTransparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Doanh thu theo nhóm khách hàng và giới tính'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 236.67,
+          "width": 381.11,
+          "x": 900.00,
+          "y": 228.89,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"6f2f1c9d5a25490fa762\",\"layouts\":[{\"id\":0,\"position\":{\"x\":340.893470790378,\"y\":235.32646048109964,\"z\":14000,\"width\":558.6254295532646,\"height\":214.43298969072163,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"X\":[{\"queryRef\":\"Sum(supermarket_data.Quantity)\",\"active\":true}],\"Series\":[{\"queryRef\":\"supermarket_data.Customer type\"}],\"Y\":[{\"queryRef\":\"Sum(supermarket_data.Rating)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Quantity\"},\"Name\":\"Sum(supermarket_data.Quantity)\",\"NativeReferenceName\":\"Quantity\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"},\"Name\":\"supermarket_data.Customer type\",\"NativeReferenceName\":\"Customer type\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Rating\"}},\"Function\":1},\"Name\":\"Sum(supermarket_data.Rating)\",\"NativeReferenceName\":\"Average of Rating\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Tương quan giữa rating và tổng tiền'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Arial'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 214.43,
+          "width": 558.63,
+          "x": 340.89,
+          "y": 235.33,
+          "z": 14000.00
+        },
+        {
+          "config": "{\"name\":\"a4318d138801a76574a6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":171.5463917525773,\"y\":87.97250859106529,\"z\":13000,\"width\":170.446735395189,\"height\":58.281786941580755,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"supermarket_data.Product line\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Product line\"},\"Name\":\"supermarket_data.Product line\",\"NativeReferenceName\":\"Product line\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 58.28,
+          "width": 170.45,
+          "x": 171.55,
+          "y": 87.97,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"da8b14f301de051b7c67\",\"layouts\":[{\"id\":0,\"position\":{\"x\":464.44444444444446,\"y\":465.55555555555554,\"z\":0,\"width\":397.77777777777777,\"height\":254.44444444444443,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"supermarket_data.Gender\",\"active\":true}],\"Y\":[{\"queryRef\":\"CountNonNull(supermarket_data.Customer type)\"}],\"Series\":[{\"queryRef\":\"supermarket_data.Payment\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Gender\"},\"Name\":\"supermarket_data.Gender\",\"NativeReferenceName\":\"Gender\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"}},\"Function\":5},\"Name\":\"CountNonNull(supermarket_data.Customer type)\",\"NativeReferenceName\":\"Customer type\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Payment\"},\"Name\":\"supermarket_data.Payment\",\"NativeReferenceName\":\"Payment\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"}},\"Function\":5}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Xu hướng thanh toán theo giới tính'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Arial'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 254.44,
+          "width": 397.78,
+          "x": 464.44,
+          "y": 465.56,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"df17702bee10b6b74009\",\"layouts\":[{\"id\":0,\"position\":{\"x\":180.34364261168383,\"y\":146.25429553264604,\"z\":10000,\"width\":158.35051546391753,\"height\":178.1443298969072,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(supermarket_data.grossprofit)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"grossprofit\"}},\"Function\":0},\"Name\":\"Sum(supermarket_data.grossprofit)\",\"NativeReferenceName\":\"Sum of grossprofit\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"grossprofit\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"36D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 178.14,
+          "width": 158.35,
+          "x": 180.34,
+          "y": 146.25,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"e5516a9f2127c8230149\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":87.97250859106529,\"z\":5000,\"width\":170.446735395189,\"height\":58.281786941580755,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"supermarket_data.City\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"City\"},\"Name\":\"supermarket_data.City\",\"NativeReferenceName\":\"City\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 58.28,
+          "width": 170.45,
+          "x": 0.00,
+          "y": 87.97,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"ed16ea909747a1999769\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":554.2268041237113,\"z\":6000,\"width\":464.0549828178694,\"height\":166.04810996563572,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Values\":[{\"queryRef\":\"supermarket_data.Revenue\"}],\"Rows\":[{\"queryRef\":\"supermarket_data.Product line\",\"active\":true},{\"queryRef\":\"supermarket_data.Gender\",\"active\":true}],\"Columns\":[{\"queryRef\":\"supermarket_data.Payment\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Revenue\"},\"Name\":\"supermarket_data.Revenue\",\"NativeReferenceName\":\"Revenue\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Product line\"},\"Name\":\"supermarket_data.Product line\",\"NativeReferenceName\":\"Product line\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Gender\"},\"Name\":\"supermarket_data.Gender\",\"NativeReferenceName\":\"Gender\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Payment\"},\"Name\":\"supermarket_data.Payment\",\"NativeReferenceName\":\"Payment\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Product line\"}}}]},\"expansionStates\":[{\"roles\":[\"Rows\"],\"levels\":[{\"queryRefs\":[\"supermarket_data.Product line\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"supermarket_data\"}},\"Property\":\"Product line\"}}],\"isPinned\":true},{\"queryRefs\":[\"supermarket_data.Gender\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null,\"children\":[{\"identityValues\":[{\"Literal\":{\"Value\":\"'Fashion accessories'\"}}],\"isToggled\":true},{\"identityValues\":[{\"Literal\":{\"Value\":\"'Health and beauty'\"}}],\"isToggled\":true},{\"identityValues\":[{\"Literal\":{\"Value\":\"'Sports and travel'\"}}],\"isToggled\":true},{\"identityValues\":[{\"Literal\":{\"Value\":\"'Home and lifestyle'\"}}],\"isToggled\":true},{\"identityValues\":[{\"Literal\":{\"Value\":\"'Electronic accessories'\"}}],\"isToggled\":true}]}}],\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]",
+          "height": 166.05,
+          "width": 464.05,
+          "x": 0.00,
+          "y": 554.23,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"ef4b2b42376b1bec85ba\",\"layouts\":[{\"id\":0,\"position\":{\"x\":340.893470790378,\"y\":0,\"z\":1000,\"width\":561.9243986254295,\"height\":235.32646048109964,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Series\":[{\"queryRef\":\"supermarket_data.Customer type\"}],\"Category\":[{\"queryRef\":\"supermarket_data.Date.Variation.Date Hierarchy.Year\",\"active\":true},{\"queryRef\":\"supermarket_data.Date.Variation.Date Hierarchy.Quarter\",\"active\":true},{\"queryRef\":\"supermarket_data.Date.Variation.Date Hierarchy.Month\",\"active\":true},{\"queryRef\":\"supermarket_data.Date.Variation.Date Hierarchy.Day\"}],\"Y\":[{\"queryRef\":\"supermarket_data.Count_Orders\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"supermarket_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Customer type\"},\"Name\":\"supermarket_data.Customer type\",\"NativeReferenceName\":\"Customer type\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Year\"},\"Name\":\"supermarket_data.Date.Variation.Date Hierarchy.Year\",\"NativeReferenceName\":\"Date Year\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Quarter\"},\"Name\":\"supermarket_data.Date.Variation.Date Hierarchy.Quarter\",\"NativeReferenceName\":\"Date Quarter\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Month\"},\"Name\":\"supermarket_data.Date.Variation.Date Hierarchy.Month\",\"NativeReferenceName\":\"Date Month\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"},\"Name\":\"supermarket_data.Date.Variation.Date Hierarchy.Day\",\"NativeReferenceName\":\"Date Day\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Count_Orders\"},\"Name\":\"supermarket_data.Count_Orders\",\"NativeReferenceName\":\"Count_Orders\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{},\"vcObjects\":{\"title\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Arial'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Số lượng đơn hàng theo thời gian'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[{\"name\":null,\"expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"supermarket_data\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Year\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"l\",\"Entity\":\"LocalDateTable_ce2e71a3-7534-4c59-9de1-0aa39d5319f6\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Year\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2019L\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":2},{\"name\":null,\"expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"supermarket_data\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Quarter\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"l\",\"Entity\":\"LocalDateTable_ce2e71a3-7534-4c59-9de1-0aa39d5319f6\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"l\"}},\"Property\":\"Quarter\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Qtr 1'\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":2}]",
+          "height": 235.33,
+          "width": 561.92,
+          "x": 340.89,
+          "y": 0.00,
+          "z": 1000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

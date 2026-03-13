@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Phân tích ngành hàng siêu thị"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3f755a0b-243b-41d8-a4e1-9cd88bbb09c5"
+  }
+}

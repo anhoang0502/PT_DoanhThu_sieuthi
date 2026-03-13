@@ -1,0 +1,10 @@
+relationship 05f8bd31-c2d6-40ca-ad17-a1d0a8ba5c3c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: supermarket_data.Date
+	toColumn: LocalDateTable_ce2e71a3-7534-4c59-9de1-0aa39d5319f6.Date
+
+relationship 77eca52b-b351-4cdb-a02b-f509f0d42742
+	joinOnDateBehavior: datePartOnly
+	fromColumn: supermarket_data.Time
+	toColumn: LocalDateTable_d6cfde44-4461-4b2f-bbfa-31cefd994b63.Date
+

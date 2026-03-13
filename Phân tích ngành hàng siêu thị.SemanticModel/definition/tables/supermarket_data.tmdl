@@ -1,0 +1,228 @@
+table supermarket_data
+	lineageTag: d0928441-ddb8-460a-acc3-adbd051a615a
+
+	measure Count_Orders = DISTINCTCOUNT(supermarket_data[Invoice ID])
+		formatString: 0
+		lineageTag: b28ce720-c608-4772-bf07-b1458d63147a
+
+	measure Revenue = SUM(supermarket_data[Total])
+		lineageTag: e6557b5f-2c4f-4ad2-b017-fca706ede769
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure City_count = DISTINCTCOUNT(supermarket_data[City])
+		formatString: 0
+		lineageTag: e2a6246d-abea-44af-b119-4c22758ba2d0
+
+	column 'Invoice ID'
+		dataType: string
+		lineageTag: 09c9634a-5d9b-4715-b105-0c2556b6504b
+		summarizeBy: none
+		sourceColumn: Invoice ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Branch
+		dataType: string
+		lineageTag: b2f66219-9be4-4835-88af-950bd0b305cb
+		summarizeBy: none
+		sourceColumn: Branch
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: cc1eabc8-79bc-460e-abb2-23c38d2f54e2
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer type'
+		dataType: string
+		lineageTag: 5af83836-8625-4a13-b221-400e2916f377
+		summarizeBy: none
+		sourceColumn: Customer type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		lineageTag: 2b3ab987-49db-40f9-95b3-ec5fcb47b54b
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product line'
+		dataType: string
+		lineageTag: 07e501a4-9eaa-4595-9cf5-ef45b767b177
+		summarizeBy: none
+		sourceColumn: Product line
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit price'
+		dataType: double
+		lineageTag: 47738f4b-d34b-4137-9a77-c7544dd5c331
+		summarizeBy: sum
+		sourceColumn: Unit price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: d7b158ca-7d52-411b-92ff-d8a3d86e10bd
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tax 5%'
+		dataType: double
+		lineageTag: e9e8ff9e-5143-4bfb-b51f-6b54d379c576
+		summarizeBy: sum
+		sourceColumn: Tax 5%
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Total
+		dataType: double
+		lineageTag: 1f3f1721-0839-4ff5-a644-ada318cebe3a
+		summarizeBy: sum
+		sourceColumn: Total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c2817261-09bb-4e3c-a183-ed345c23acf0
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 05f8bd31-c2d6-40ca-ad17-a1d0a8ba5c3c
+			defaultHierarchy: LocalDateTable_ce2e71a3-7534-4c59-9de1-0aa39d5319f6.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Time
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 0ed882bb-4591-413c-937a-b232b0bf1906
+		summarizeBy: none
+		sourceColumn: Time
+
+		variation Variation
+			isDefault
+			relationship: 77eca52b-b351-4cdb-a02b-f509f0d42742
+			defaultHierarchy: LocalDateTable_d6cfde44-4461-4b2f-bbfa-31cefd994b63.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Payment
+		dataType: string
+		lineageTag: c085ea1c-4e16-4546-855f-100cec1560e5
+		summarizeBy: none
+		sourceColumn: Payment
+
+		annotation SummarizationSetBy = Automatic
+
+	column cogs
+		dataType: double
+		lineageTag: 06b8af5e-5504-4d9e-a19f-b1d62c1daf5a
+		summarizeBy: sum
+		sourceColumn: cogs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'gross margin percentage'
+		dataType: double
+		lineageTag: f4232d26-46b7-442a-94ae-a36fcc7e0a92
+		summarizeBy: sum
+		sourceColumn: gross margin percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'gross income'
+		dataType: double
+		lineageTag: 99a2aaa8-dc69-43fa-85bb-543e49b1bdb1
+		summarizeBy: sum
+		sourceColumn: gross income
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Rating
+		dataType: double
+		lineageTag: 747a2408-5a94-4eac-b63b-00eb223d3ef4
+		summarizeBy: sum
+		sourceColumn: Rating
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Year = YEAR(supermarket_data[Date])
+		formatString: 0
+		lineageTag: 354275dc-7f0c-4579-abed-75bce332e220
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter = QUARTER(supermarket_data[Date])
+		formatString: 0
+		lineageTag: 84cc3190-ebbd-43a9-93be-b2c34dbfa4bc
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month = MONTH(supermarket_data[Date])
+		formatString: 0
+		lineageTag: a30cb514-6d9e-4fa6-be83-c797e37b273f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column grossprofit = supermarket_data[Total] - supermarket_data[cogs]
+		lineageTag: 5f1da684-323f-4ad5-b479-462e6ccbe4de
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition supermarket_data = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\anhoa\Downloads\supermarket_sales.xlsx"), null, true),
+				    Sheet1_Sheet = Source{[Item="Sheet1",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(Sheet1_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Invoice ID", type text}, {"Branch", type text}, {"City", type text}, {"Customer type", type text}, {"Gender", type text}, {"Product line", type text}, {"Unit price", type number}, {"Quantity", Int64.Type}, {"Tax 5%", type number}, {"Total", type number}, {"Date", type date}, {"Time", type datetime}, {"Payment", type text}, {"cogs", type number}, {"gross margin percentage", type number}, {"gross income", type number}, {"Rating", type number}, {"Column18", type any}, {"Column19", type any}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column18", "Column19"})
+				in
+				    #"Removed Columns"
+
+	changedProperty = Name
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
