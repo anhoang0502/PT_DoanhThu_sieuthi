@@ -6,7 +6,9 @@
 
 ## Introduction
 This project analyzes the dataset "Supermarket" on Kaggle. The original data source is mentioned to have been cleaned and preprocessed. This project uses different methods to EDA the cleaned data by combining and adding more columns to the data tables.
+
 The main purpose of this project is to go through the revenue of Supermarket depending on different categories in the first three month of 2019. 
+
 Click here to view the Dashboard built based on the EDA process [https://app.powerbi.com/reportEmbed?reportId=2c551726-4066-491c-b1e6-4465d065a5c9&autoAuth=true&ctid=a74aa7fa-f7f9-4020-a84a-057abbba6e9b]
 
 ## Workflow
