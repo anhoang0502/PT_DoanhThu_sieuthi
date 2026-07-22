@@ -34,4 +34,5 @@ Click here to view the Dashboard built based on the EDA process [https://app.pow
 ## Download BI file to local
 1. Clone or download this project.
 2. Open the `.pbix` file (or `.pbip` folder) by **Power BI Desktop**.
+<img width="3112" height="1666" alt="image" src="https://github.com/user-attachments/assets/4e455cc6-27b4-499d-ac2a-491108473970" />
 
